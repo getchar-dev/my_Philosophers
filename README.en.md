@@ -17,8 +17,11 @@ An Agent Skill that rewrites your prompts using philosophers' **methods**. It do
 | Auto | `Make this prompt more philosophical: ...` |
 | Named | `Revise this with Kant: ...` |
 | Debate | `Have the philosophers debate this prompt: ...` |
+| Run | `Make this prompt more philosophical and run it: ...` |
 
-Prompts that are already clear are left alone. Missing facts become `[placeholders]` and are never invented.
+By default you get the rewritten prompt and nothing else. Add "and run it" to any mode to have the work done too. If essential information is missing, the skill asks first.
+
+Prompts that are already clear are left unedited. Missing facts become `[placeholders]` and are never invented.
 
 ## Philosophers
 
