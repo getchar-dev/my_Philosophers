@@ -20,9 +20,11 @@ Socrates, Aristotle, Descartes, Hume, Kant, Nietzsche, Wittgenstein, Popper, Raw
 
 ## Install
 
-Download this repository, then copy `skills/my-philosophers` into your agent's skills folder. For Claude Code, run this from the downloaded repository:
+Download this repository and copy `skills/my-philosophers` into your agent's skills folder. For Claude Code:
 
 ```bash
+git clone https://github.com/getchar-dev/my_Philosophers.git
+cd my_Philosophers
 mkdir -p ~/.claude/skills && cp -R skills/my-philosophers ~/.claude/skills/
 ```
 

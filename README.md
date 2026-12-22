@@ -40,9 +40,11 @@
 
 ## 설치
 
-이 저장소를 내려받은 뒤, `skills/my-philosophers` 폴더를 에이전트의 스킬 폴더에 복사하세요. Claude Code를 쓴다면 내려받은 저장소 폴더에서 다음을 실행합니다.
+이 저장소를 내려받아 `skills/my-philosophers` 폴더를 에이전트의 스킬 폴더에 복사하세요. Claude Code에서는 다음과 같습니다.
 
 ```bash
+git clone https://github.com/getchar-dev/my_Philosophers.git
+cd my_Philosophers
 mkdir -p ~/.claude/skills && cp -R skills/my-philosophers ~/.claude/skills/
 ```
 
