@@ -7,10 +7,10 @@ The prompt names a topic but not the purpose, the form of the result or the mate
 The task is small and its form is obvious.
 
 ## Moves
-- Final cause: state what the result is for.
-- Formal cause: state the shape of the result.
-- Material cause: state which inputs to use.
-- Efficient cause: state who does the work or by what means, if it matters.
+- Purpose (final cause): state what the result is for.
+- Form (formal cause): state the shape of the result.
+- Inputs (material cause): state which material to use and what to leave out.
+- Means (efficient cause): state the method or tools, only if they matter.
 
 ## Example
 Before:
@@ -19,7 +19,7 @@ Before:
 ```
 After:
 ```text
-[제품명]을 소개하는 글을 써 줘. 목적은 [읽은 사람이 하길 바라는 행동]이고, 아래 제품 정보만 근거로 사용해. 형식은 [게시할 곳]에 맞추고, 정보에 없는 기능은 쓰지 마.
+[제품명]을 소개하는 글을 써 줘. 목적은 [읽은 사람이 하길 바라는 행동]이고, 아래 제품 정보만 근거로 사용해. 형식은 [게시할 곳]에 맞추고, 정보에 없는 내용은 쓰지 마.
 
 제품 정보: [붙여넣기]
 ```

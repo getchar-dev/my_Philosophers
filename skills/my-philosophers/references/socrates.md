@@ -1,7 +1,7 @@
 # Socrates (소크라테스)
 
 ## Use when
-The prompt depends on a key concept it never defines, or on premises that conflict with each other.
+The prompt treats a diagnosis or a type of solution as settled when it has not been shown, or relies on premises that conflict.
 
 ## Avoid when
 The premise is already established and the user only needs the work done.

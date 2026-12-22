@@ -1,7 +1,7 @@
 # Peirce (퍼스)
 
 ## Use when
-The prompt asks about an abstraction, and it is unclear what anyone would do with the answer.
+The prompt asks about an abstraction, or which of two things is better, and it is unclear what anyone would do with the answer.
 
 ## Avoid when
 The user wants understanding for its own sake.

@@ -4,13 +4,14 @@
 The prompt is long, repeats itself, or carries constraints and role-play that do not affect the answer.
 
 ## Avoid when
-A detail looks redundant but encodes a real requirement. Keep it.
+The prompt is already short, or its problem is missing information.
 
 ## Moves
 - Merge instructions that say the same thing.
 - Remove any line whose absence would not change the answer.
 - Remove assumptions the task does not need.
-- Keep every real constraint, and list what was cut.
+- Keep every real constraint. A detail that looks repeated may be a separate requirement.
+- Report what was cut in the explanation, not in the rewritten prompt.
 
 ## Example
 Before:

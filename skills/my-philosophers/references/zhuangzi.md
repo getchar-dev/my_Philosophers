@@ -1,16 +1,17 @@
 # Zhuangzi (장자)
 
 ## Use when
-The prompt forces a choice between two options, or judges by a single fixed standard.
+The prompt forces a personal or practical choice between too few options, or judges it by a single fixed standard.
 
 ## Avoid when
 The options really are fixed and a decision is due.
 
 ## Moves
 - Ask what the two sides both take for granted.
-- Describe the situation from another party's viewpoint.
+- Change the scale or time span by which the outcome is judged.
 - Ask what use the "useless" option might have.
-- Look for a path along the grain of the situation, not against it.
+- Look for a path that uses the existing conditions and does not fight them.
+- If the user asked for a choice, still end with one.
 
 ## Example
 Before:
@@ -19,7 +20,7 @@ Before:
 ```
 After:
 ```text
-퇴사할지 말지 고민 중이야. 지금 상황은 [상황]이야. 두 선택지가 함께 전제하는 것이 무엇인지 짚고, 그 전제를 벗어난 선택지도 찾아 줘. 이 상황에서 억지로 힘을 쓰는 부분과 자연스럽게 풀리는 부분을 구분한 다음, 마지막에는 하나를 골라 이유를 말해 줘.
+퇴사할지 말지 고민 중이야. 지금 상황은 [상황]이야. 두 선택지가 함께 전제하는 것이 무엇인지 짚고, 그 전제를 벗어난 선택지도 찾아 줘. 1년 뒤와 10년 뒤를 기준으로 각각 판단이 달라지는지도 비교하고, 마지막에는 하나를 골라 이유를 말해 줘.
 ```
 
 ## Common misreading

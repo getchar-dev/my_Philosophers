@@ -4,6 +4,12 @@
 
 An Agent Skill that rewrites your prompts using philosophers' **methods**. It does not imitate their voices or add quotations. It changes what the prompt asks for.
 
+**Example (Popper)**
+
+> Before: Analyze why my startup idea will succeed.
+>
+> After: Stress-test my startup idea. List the assumptions that must hold as claims that could turn out false, and say what evidence would count against each. (…) Idea: [describe it]
+
 ## Usage
 
 | Mode | Say something like |
@@ -27,6 +33,8 @@ git clone https://github.com/getchar-dev/my_Philosophers.git
 cd my_Philosophers
 mkdir -p ~/.claude/skills && cp -R skills/my-philosophers ~/.claude/skills/
 ```
+
+For a single project, copy it to that project's `.claude/skills/` instead. Then start a new session and use the phrases above, or call `/my-philosophers`.
 
 ## Add a philosopher
 
