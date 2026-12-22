@@ -1,7 +1,7 @@
 # Socrates (소크라테스)
 
 ## Use when
-The prompt treats something as settled that may be false or undefined.
+The prompt depends on a key concept it never defines, or on premises that conflict with each other.
 
 ## Avoid when
 The premise is already established and the user only needs the work done.
