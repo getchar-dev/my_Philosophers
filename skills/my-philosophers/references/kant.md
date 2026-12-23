@@ -26,4 +26,4 @@ After:
 The categorical imperative is not the golden rule, which Kant criticises in a note to the *Groundwork* (4:430).
 
 ## Sources
-*Groundwork* 4:421, 4:429; https://plato.stanford.edu/entries/kant-moral/
+*Groundwork* 4:421, 4:429, *Critique of Pure Reason* (Preface to 2nd ed., Transcendental Dialectic); https://plato.stanford.edu/entries/kant-moral/

@@ -8,7 +8,7 @@ An Agent Skill that rewrites your prompts using philosophers' **methods**. It do
 
 > Before: Analyze why my startup idea will succeed.
 >
-> After: Stress-test my startup idea. List the assumptions that must hold as claims that could turn out false, and say what evidence would count against each. (…) Idea: [describe it]
+> After: Stress-test my startup idea. Before gathering support, make the strongest case against it, list the assumptions that must hold as claims that could turn out false, and say what evidence would refute each. Keep only what survives as a provisional conclusion, and suggest a low-cost test for the riskiest assumption. Idea: [describe it]
 
 ## Usage
 
@@ -37,12 +37,18 @@ cd my_Philosophers
 mkdir -p ~/.claude/skills && cp -R skills/my-philosophers ~/.claude/skills/
 ```
 
-For a single project, copy it to that project's `.claude/skills/` instead. Then start a new session and use the phrases above, or call `/my-philosophers`.
+For a single project, copy it to that project's `.claude/skills/` instead. You can also install the same folder in other agents' standard skills paths:
+
+- Shared project skills: `.agents/skills/`
+- Codex: `~/.codex/skills/`
+- Antigravity: `~/.gemini/config/skills/`
+
+Then start a new session and use the phrases above, or call `/my-philosophers`.
 
 ## Add a philosopher
 
 1. Add a file to `skills/my-philosophers/references/` with the same sections as the others.
-2. Add a row to the table in `SKILL.md` and the name to its `description`.
+2. Add a row to the table in `SKILL.md`, and add the name to its `description`, `README.md`, and `README.en.md`.
 3. Run `python3 scripts/validate.py`.
 
 ## License
